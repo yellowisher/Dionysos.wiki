@@ -11,9 +11,9 @@ Dionysos is **interesting** and **exciting** network program!
  * People in different location can play music together via network!
 
 ## Key features
-* **Chatting room**  
+* **Room system**  
  * Users can create and join their own room!
-* **Record**
+* **Recording**
  * Dionysos also provide recording and saving as .wave file!
 
 ## Technology
@@ -22,4 +22,4 @@ Dionysos is **interesting** and **exciting** network program!
 * **TCP/UDP Lobby server**
  * Lobby server and client room with TCP/UDP socket
 * **UPNP**
- * For host behind NAT, uses Weupnp
+ * For host behind NAT, provide port forwarding with WeUPnP
