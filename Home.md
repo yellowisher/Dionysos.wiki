@@ -23,3 +23,16 @@ Dionysos is **interesting** and **exciting** network program!
  * Lobby server and client room with TCP/UDP socket
 * **UPNP**
  * For host behind NAT, provide port forwarding with WeUPnP
+
+## Schedule
+10/28 ~ 11/4 : Add function or delete unnecessary function. Final proposal
+
+11/4 ~ 11/7 : Design Using Interface
+
+11/8 ~ 11/29 : Develop
+
+11/30 : Beta Test
+
+11/30 ~ 12/7 : QA / Fix Bug
+
+12/9 :  Final Presentation
