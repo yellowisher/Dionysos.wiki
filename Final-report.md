@@ -1,0 +1,40 @@
+# Dionysos
+Dionysos is network ensemble program!
+
+## Features
+
+**1. Virtual instruments**
+- Piano
+- Guitar
+- Drum
+
+**2. Host & client connection**
+- Ensemble
+- Chatting
+
+**3. Room hosting by lobby server**
+- LAN mode room
+
+**4. NAT traversal support**
+- UPnP support with weupnp
+- TCP hole punching (STTN server)
+
+**5. Recording to .WAV file**
+
+## Used library & tools
+- Java Swing/NetBean
+- weupnp
+
+## References
+
+## Role
+1. 김동제 201533633  
+Lobby server, NAT traversal, Resources, Virtual guitar
+
+2. 김준환 201433677  
+WAV recording, LAN mode,  NAT traversal, Virtual piano
+
+3. 심세용 201433677  
+Host/Client connection, Chatting, room GUI, Virtual drum
+
+(Because we were not familiar to Github, and we worked part-by-part, we merged our works manually)
