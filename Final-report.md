@@ -28,17 +28,17 @@ Dionysos is network ensemble program!
 ## References
 
 ## Role
-1. 김동제 201533633  
-Lobby server, NAT traversal, Resources, Virtual guitar
+**1. 김동제 201533633**  
+Lobby server, Sound resources, NAT traversal, Virtual guitar
 
-2. 김준환 201433677  
+**2. 김준환 201433677**  
 WAV recording, LAN mode,  NAT traversal, Virtual piano
 
-3. 심세용 201433677  
+**3. 심세용 201433677**  
 Host/Client connection, Chatting, room GUI, Virtual drum
 
-4. All of 3  
+**4. All of 3**  
 QA, Debugging, testing! Actually we worked together all over parts!
 
-**(Because we were not familiar with GitHub, and we worked part-by-part, we merged our works manually.**
-**So we worked our parts, merged codes, and I did just upload to GitHub!)**
+**(Because we were not familiar with GitHub, and we worked part-by-part, we had to merge our works manually.**
+**So we worked our parts, merged codes, and I just uploaded to GitHub!)**
