@@ -22,8 +22,7 @@ Users in same room can chat and play instruments together via protocol.
 ###3. Room telling service by lobby server
 <img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-007.png" width="300">  
 - **Lobby server**  
-Rather than client puts IP address of host, we have lobby server (which might be running now in dong-jae's house)  
-that provide list of online rooms to every client. They can join any room in the list.  
+Rather than client puts IP address of host, we have lobby server (which might be running now in dong-jae's house) that provide list of online rooms to every client. They can join any room in the list.  
 Requesting room list is simple request-response, which don't need connection. So we used UDP socket.  
 [Structure detail]()
 
