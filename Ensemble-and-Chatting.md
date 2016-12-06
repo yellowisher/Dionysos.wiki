@@ -1,3 +1,5 @@
+<img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-005.png" width="700">  
+
 Users in same room can chat or play instruments together.
 They are TCP-based client-server model, host is server.
 
