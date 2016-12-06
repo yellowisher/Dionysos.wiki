@@ -42,6 +42,7 @@ NAT port mapping with UPnP library(weupnp)
 - **TCP hole punching (STTN server)**  
 Rather than port mapping by protocol, (which doesn't work for NATs) try NAT port mapping with dummy packet.
 STTN server in dong-jae's desktop (TCP version of STUN server XD) helps this.  
+
 [Structure detail]()
 
 ###5. Recording as .WAV file  
