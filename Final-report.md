@@ -1,23 +1,42 @@
 # Dionysos
+<img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-001.png" width="400">  
 Dionysos is network ensemble program!
 
 ## Features
 
-**1. Virtual instruments**
-- Piano
-- Guitar
-- Drum
+**1. Virtual instruments**  
+Simple virtual instruments (playable on computer with keyboard)
+- **Piano**  
+<img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-002.png" width="200">  
+- **Guitar**  
+<img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-003.png" width="200">  
+- **Drum**  
+<img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-004.png" width="200">  
 
-**2. Host & client connection**
-- Ensemble
-- Chatting
+**2. Host & client connection**  
+Dionysos uses TCP based host-client room structure, client joins host's room.
+- **Ensemble & Chatting**  
+Users in same room can chat and play instruments together via protocol.  
+[Structure detail]()
 
 **3. Room hosting by lobby server**
-- LAN mode room
+- **Lobby server**  
+Rather than client puts IP address of host, we have lobby server (which might be running now in don-jae's house)  
+that provide online list of rooms to every client. They can join any room in the list.  
+We thought requesting room list is similar to DNS query
 
-**4. NAT traversal support**
-- UPnP support with weupnp
-- TCP hole punching (STTN server)
+- **LAN mode room**  
+And for users in same network, LAN mode room is also available (they don't need to be connected to the Internet)  
+(Actually, the motivation of LAN mode was NAT traversal)
+
+**4. NAT traversal support**  
+Dionysos also provides some method to traverse NAT.  
+Because our test environments were almost behind the NATs, this was pretty big issue.
+- **UPnP support with weupnp**  
+NAT port mapping with UPnP library(weupnp)  
+(It worked in some environments, but when there are two more NATs, it didn't. (like our school) )
+- **TCP hole punching (STTN server)**  
+
 
 **5. Recording as .WAV file**
 
