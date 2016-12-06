@@ -19,18 +19,15 @@ Dionysos is network ensemble program!
 - UPnP support with weupnp
 - TCP hole punching (STTN server)
 
-**5. Recording to .WAV file**
+**5. Recording as .WAV file**
 
 ## Used library & tools
-- Java Swing/NetBean
-- weupnp
+- Java Swing/NetBean for GUI
+- weupnp (https://github.com/bitletorg/weupnp)
 
 ## References
 
 ## Role
-0. All of 3  
-QA, Debugging, testing! Actually we worked together all over parts!
-
 1. 김동제 201533633  
 Lobby server, NAT traversal, Resources, Virtual guitar
 
@@ -40,5 +37,8 @@ WAV recording, LAN mode,  NAT traversal, Virtual piano
 3. 심세용 201433677  
 Host/Client connection, Chatting, room GUI, Virtual drum
 
-(Because we were not familiar to GitHub, and we worked part-by-part, we merged our works manually.
-So we worked our parts, merged codes, and I did just upload to GitHub!)
+4. All of 3  
+QA, Debugging, testing! Actually we worked together all over parts!
+
+**(Because we were not familiar with GitHub, and we worked part-by-part, we merged our works manually.**
+**So we worked our parts, merged codes, and I did just upload to GitHub!)**
