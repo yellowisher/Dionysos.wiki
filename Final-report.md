@@ -4,7 +4,7 @@ Dionysos is network ensemble program!
 
 ## Features
 
-**1. Virtual instruments**  
+###1. Virtual instruments  
 Simple virtual instruments (playable on computer with keyboard)
 - **Piano**  
 <img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-002.png" width="200">  
@@ -13,38 +13,41 @@ Simple virtual instruments (playable on computer with keyboard)
 - **Drum**  
 <img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-004.png" width="200">  
 
-**2. Host & client connection**  
+###2. Host & client connection  
 Dionysos uses TCP based host-client room structure, client joins host's room.
 - **Ensemble & Chatting**  
 Users in same room can chat and play instruments together via protocol.  
 [Structure detail]()
 
-**3. Room hosting by lobby server**
+###3. Room telling service by lobby server
 - **Lobby server**  
-Rather than client puts IP address of host, we have lobby server (which might be running now in don-jae's house)  
-that provide online list of rooms to every client. They can join any room in the list.  
-We thought requesting room list is similar to DNS query
+Rather than client puts IP address of host, we have lobby server (which might be running now in dong-jae's house)  
+that provide list of online rooms to every client. They can join any room in the list.  
+Requesting room list is simple request-response, which don't need connection. So we used UDP socket.
 
 - **LAN mode room**  
 And for users in same network, LAN mode room is also available (they don't need to be connected to the Internet)  
 (Actually, the motivation of LAN mode was NAT traversal)
 
-**4. NAT traversal support**  
+###4. NAT traversal support  
 Dionysos also provides some method to traverse NAT.  
 Because our test environments were almost behind the NATs, this was pretty big issue.
 - **UPnP support with weupnp**  
 NAT port mapping with UPnP library(weupnp)  
 (It worked in some environments, but when there are two more NATs, it didn't. (like our school) )
+
 - **TCP hole punching (STTN server)**  
+Rather than port mapping by protocol, (which doesn't work for NATs) try NAT port mapping with dummy packet.
+STTN server in dong-jae's desktop (TCP version of STUN server XD) helps this.
 
-
-**5. Recording as .WAV file**
+###5. Recording as .WAV file  
+And user can record ensemble to .WAV file.
+Actually they doesn't record sound, they just records protocols and create .WAV file.
 
 ## Used library & tools
 - Java Swing/NetBean for GUI
 - weupnp (https://github.com/bitletorg/weupnp)
-
-## References
+- Sound resources from www.freesound.org
 
 ## Role
 **1. 김동제 201533633**  
