@@ -20,16 +20,20 @@ Users in same room can chat and play instruments together via protocol.
 [Structure detail]()
 
 ###3. Room telling service by lobby server
+<img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-007.png" width="300">  
 - **Lobby server**  
 Rather than client puts IP address of host, we have lobby server (which might be running now in dong-jae's house)  
 that provide list of online rooms to every client. They can join any room in the list.  
-Requesting room list is simple request-response, which don't need connection. So we used UDP socket.
+Requesting room list is simple request-response, which don't need connection. So we used UDP socket.  
+[Structure detail]()
 
 - **LAN mode room**  
 And for users in same network, LAN mode room is also available (they don't need to be connected to the Internet)  
-(Actually, the motivation of LAN mode was NAT traversal)
+(Actually, the motivation of LAN mode was NAT traversal)  
+[Structure detail]()
 
 ###4. NAT traversal support  
+<img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-006.png" width="300">  
 Dionysos also provides some method to traverse NAT.  
 Because our test environments were almost behind the NATs, this was pretty big issue.
 - **UPnP support with weupnp**  
@@ -38,11 +42,13 @@ NAT port mapping with UPnP library(weupnp)
 
 - **TCP hole punching (STTN server)**  
 Rather than port mapping by protocol, (which doesn't work for NATs) try NAT port mapping with dummy packet.
-STTN server in dong-jae's desktop (TCP version of STUN server XD) helps this.
+STTN server in dong-jae's desktop (TCP version of STUN server XD) helps this.  
+[Structure detail]()
 
 ###5. Recording as .WAV file  
-And user can record ensemble to .WAV file.
-Actually they doesn't record sound, they just records protocols and create .WAV file.
+<img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-009.png" width="300">  
+And user can record ensemble to .WAV file.  
+Actually they doesn't record sound, they just records protocols and create .WAV file with them.
 
 ## Used library & tools
 - Java Swing/NetBean for GUI
