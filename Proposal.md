@@ -19,7 +19,7 @@ Dionysos is **interesting** and **exciting** network program!
 ## Technology
 * **JAVA Swing GUI**
  * NetBean and simple Swing codes
-* **TCP/UDP Lobby server**
+* **TCP/IP Lobby server**
  * Lobby server and client room with TCP/UDP socket
 * **UPNP**
  * For host behind NAT, provide port forwarding with WeUPnP
