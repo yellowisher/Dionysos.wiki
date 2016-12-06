@@ -1,0 +1,9 @@
+We wanted test our program in school, so we have to deal with NAT problem.
+
+At first, we simple used UPnP library. But even thought port mapping is succeed, we cannot join others room.  
+The reason was double NAT, mapping was done only on first NAT.  
+
+Second, we created LAN room, so we were able to test our program in school.
+
+But it wasn't generally solution, we finally reached TCP hole punching.
+We referenced [document](http://www.bford.info/pub/net/p2pnat/index.html) to implementation, and because we explain it on source codes ([#1](https://github.com/yellowisher/Dionysos/blob/master/src/RoomScreen/Connection/TCPHolePuncher.java), [#2](https://github.com/yellowisher/Dionysos/blob/master/Dionysos_LobbyServer/src/LobbyServer/STTNServer.java)), and there is nothing special in our hole punching, skip the e​xplanation.
