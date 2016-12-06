@@ -9,4 +9,7 @@ But it wasn't generally solution, we finally reached TCP hole punching.
 We referenced [document](http://www.bford.info/pub/net/p2pnat/index.html).  
 Because we explain it on source codes ([#1](https://github.com/yellowisher/Dionysos/blob/master/src/RoomScreen/Connection/TCPHolePuncher.java), [#2](https://github.com/yellowisher/Dionysos/blob/master/Dionysos_LobbyServer/src/LobbyServer/STTNServer.java)), and there is nothing special in our implementation, we'll skip the e​xplanation.  
 
+The reason of keeping UPnP after hole punching is, some NAT doesn't support TCP hole punching.  
+And in some of such case, UPnP might work. So we didn't remove it but make an option panel.
+
 The reason why we didn't use relay server is, our server (physically) is just a small desktop, so we thought relay server would be too heavy for our server.
