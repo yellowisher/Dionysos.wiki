@@ -7,6 +7,6 @@
 * [Member information](https://github.com/yellowisher/Dionysos/wiki/Member-infomation)
 
 #### Structure deatil
-* []
+* [Ensemble and Chatting](https://github.com/yellowisher/Dionysos/wiki/Ensemble-and-Chatting)
 * []
 * []
