@@ -9,4 +9,4 @@
 #### Structure deatil
 * [Ensemble and Chatting](https://github.com/yellowisher/Dionysos/wiki/Ensemble-and-Chatting)
 * [Lobby server](https://github.com/yellowisher/Dionysos/wiki/Lobby-server)
-* []
+* [LAN Room](https://github.com/yellowisher/Dionysos/wiki/LAN-room)
