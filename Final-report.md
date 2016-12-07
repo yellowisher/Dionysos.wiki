@@ -17,19 +17,19 @@ Simple virtual instruments (playable on computer with keyboard)
 Dionysos uses TCP based host-client room structure, client joins host's room.
 - **Ensemble & Chatting**  
 Users in same room can chat and play instruments together via protocol.  
-[Structure detail]()
+[Structure detail](https://github.com/yellowisher/Dionysos/wiki/Ensemble-and-Chatting)
 
 ###3. Room telling service by lobby server
 <img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-007.png" width="400">  
 - **Lobby server**  
 Rather than client puts IP address of host, we have lobby server (which might be running now in dong-jae's house) that provide list of online rooms to every client. They can join any room in the list.  
 Requesting room list is simple request-response, which don't need connection. So we used UDP socket.  
-[Structure detail]()
+[Structure detail](https://github.com/yellowisher/Dionysos/wiki/Lobby-server)
 
 - **LAN mode room**  
 And for users in the same network, LAN mode room is also available (they don't need to be connected to the Internet)  
 (Actually, the motivation of LAN mode was NAT traversal)  
-[Structure detail]()
+[Structure detail](https://github.com/yellowisher/Dionysos/wiki/LAN-room)
 
 ###4. NAT traversal support  
 <img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-006.png" width="300">  
@@ -43,7 +43,7 @@ NAT port mapping with UPnP library(weupnp)
 Rather than port mapping by protocol, (which doesn't work for NATs) try NAT port mapping with dummy packet.
 STTN server (TCP version of STUN server XD) in dong-jae's desktop helps this.  
 
-[Structure detail]()
+[Structure detail](https://github.com/yellowisher/Dionysos/wiki/NAT-Traversal)
 
 ###5. Recording as .WAV file  
 <img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-009.png" width="400">  
