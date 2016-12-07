@@ -1,3 +1,4 @@
+[Lobby server source codes](https://github.com/yellowisher/Dionysos/tree/master/Dionysos_LobbyServer/src/LobbyServer)
 Lobby server opens 3 socket.  
 
 1. Host port as 9392 TCP  
