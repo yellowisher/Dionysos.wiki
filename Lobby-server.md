@@ -9,10 +9,10 @@ Lobby server opens 3 socket.
 
 Client doesn't join host by typing IP address of host, rather, they got list of rooms from lobby server.  
 When host creates an online room, it opens 2 sockets, one for register to lobby server and one for accepting clients. (behavior is little bit different when TCP hole punching/UPnP, though)  
-When it registers, it sends RoomInfo, serializable object contains room name, password(if has) IP address, port, number of users etc.  
+When it registers, it sends RoomInfo (serializable object contains room name, password(if has) IP address, port, number of users etc) with its client accepting port number.  
 
-After lobby server got object, it fill IP address and port number by lobby server's view. (public end point)
-And lobby server keeps that RoomInfo in its room map until disconnection.  
+After lobby server got object, it fill IP by lobby server's view. (public IP address)
+And lobby server keeps that RoomInfo in its room map until the socket disconnection.  
 
 To react faster to accidental disconnection, (such as computer shut down) sotimeout of this connection is only 2 minutes. So to keep this connection, host sends a packet in every 30 seconds, if it fails 4 times in a row, lobby server considers it as disconnection and remove it from its map.  
 
