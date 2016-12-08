@@ -49,7 +49,7 @@ STTN server (TCP version of STUN server XD) in dong-jae's desktop helps this.
 <img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-009.png" width="400">  
 And users can record their ensemble to .WAV file.  
 Actually they doesn't record sound itself, they just records protocols and create .WAV file via protocol.
-[Song with our recorder](https://github.com/yellowisher/Dionysos/blob/master/ReportResources/EpicSong.wav)
+[Song with our recorder](https://drive.google.com/open?id=0B8MuqyqBJ3SLREItRWkzbHdNakE)
 
 ## Used library & tools
 - Java Swing/NetBean for GUI
@@ -63,7 +63,7 @@ Lobby server, Sound resources, NAT traversal, Virtual guitar
 **2. 김준환 201433677**  
 WAV recording, LAN mode,  NAT traversal, Virtual piano
 
-**3. 심세용 201433677**  
+**3. 심세용 201433693**  
 Host/Client connection, Chatting, room GUI, Virtual drum
 
 **4. All of 3**  
