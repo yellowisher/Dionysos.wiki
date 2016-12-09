@@ -57,7 +57,7 @@ Actually they doesn't record sound itself, they just records protocols and creat
 - Sound resources from www.freesound.org
 
 ## Role
-**1. 김동제 201533633**  
+**1. 김동재 201533633**  
 Lobby server, Sound resources, NAT traversal, Virtual guitar
 
 **2. 김준환 201433677**  
