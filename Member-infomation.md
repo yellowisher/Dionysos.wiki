@@ -1,4 +1,4 @@
-##1. 김동제 (kdjm1ru@naver.com)
+##1. 김동재 (kdjm1ru@naver.com)
 [<img src="https://avatars0.githubusercontent.com/u/23074145?v=3&s=460" width="100">](https://github.com/M1ru)  
 **Virtual instrument**  
 **Final report / PPT**  
