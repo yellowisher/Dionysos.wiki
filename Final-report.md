@@ -22,8 +22,8 @@ Users in same room can chat and play instruments together via protocol.
 ###3. Room telling service by lobby server
 <img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-007.png" width="400">  
 - **Lobby server**  
-Rather than client puts IP address of host, we have lobby server (which might be running now in dong-jae's house) that provide list of online rooms to every client. They can join any room in the list.  
-Requesting room list is simple request-response, which don't need connection. So we used UDP socket.  
+Rather than client puts IP address of host, we have lobby server (which might be running now in dong-jae's house) that provides list of online rooms to every client. They can join any room in the list.  
+Requesting room list is simple request-response, which doesn't need a connection. So we used UDP socket.  
 [Structure detail](https://github.com/yellowisher/Dionysos/wiki/Lobby-server)
 
 - **LAN mode room**  
@@ -48,7 +48,7 @@ STTN server (TCP version of STUN server XD) in dong-jae's desktop helps this.
 ###5. Recording as .WAV file  
 <img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-009.png" width="400">  
 And users can record their ensemble to .WAV file.  
-Actually they doesn't record sound itself, they just records protocols and create .WAV file via protocol.
+Actually it doesn't record sound itself, it just records protocol log and create .WAV file via log.
 [Song with our recorder](https://drive.google.com/open?id=0B8MuqyqBJ3SLREItRWkzbHdNakE)
 
 ## Used library & tools
