@@ -4,23 +4,26 @@ Dionysos is network ensemble program!
 
 ## Features
 
-###1. Virtual instruments  
+### 1. Virtual instruments  
 Simple virtual instruments (playable on computer with keyboard)
 - **Piano**  
-<img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-002.png" width="200">  
+<img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-002.png" width="200">
+
 - **Guitar**  
-<img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-003.png" width="200">  
+<img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-003.png" width="200">
+
 - **Drum**  
 <img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-004.png" width="200">  
 
-###2. Host & client connection  
+### 2. Host & client connection  
 Dionysos uses TCP based host-client room structure, client joins host's room.
 - **Ensemble & Chatting**  
 Users in same room can chat and play instruments together via protocol.  
 [Structure detail](https://github.com/yellowisher/Dionysos/wiki/Ensemble-and-Chatting)
 
-###3. Room telling service by lobby server
-<img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-007.png" width="400">  
+### 3. Room telling service by lobby server
+<img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-007.png" width="400">
+
 - **Lobby server**  
 Rather than client puts IP address of host, we have lobby server (which might be running now in dong-jae's house) that provides list of online rooms to every client. They can join any room in the list.  
 Requesting room list is simple request-response, which doesn't need a connection. So we used UDP socket.  
@@ -31,24 +34,28 @@ And for users in the same network, LAN mode room is also available (they don't n
 (Actually, the motivation of LAN mode was NAT traversal)  
 [Structure detail](https://github.com/yellowisher/Dionysos/wiki/LAN-room)
 
-###4. NAT traversal support  
+### 4. NAT traversal support  
 <img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-006.png" width="300">  
+
 Dionysos also provides some method to traverse NAT.  
 Because our test environments were almost behind the NATs, this was pretty big issue.
+
 - **UPnP support with weupnp**  
 NAT port mapping with UPnP library(weupnp)  
-(It worked in some environments, but if there are two more NATs, it didn't. (like our school newtowrk) )
+(It worked in some environments, but if there are two or more NATs, it didn't. (like our school newtowrk) )
 
 - **TCP hole punching (STTN server)**  
-Rather than port mapping by protocol, (which doesn't work for NATs) try NAT port mapping with dummy packet.
+Rather than port mapping by protocol, (which doesn't work for multiple NATs) try NAT port mapping with dummy packet.
 STTN server (TCP version of STUN server XD) in dong-jae's desktop helps this.  
 
 [Structure detail](https://github.com/yellowisher/Dionysos/wiki/NAT-Traversal)
 
-###5. Recording as .WAV file  
+### 5. Recording as .WAV file  
 <img src="https://github.com/yellowisher/Dionysos/blob/master/ReportResources/K-009.png" width="400">  
+
 And users can record their ensemble to .WAV file.  
 Actually it doesn't record sound itself, it just records protocol log and create .WAV file via log.
+
 [Song with our recorder](https://drive.google.com/open?id=0B8MuqyqBJ3SLREItRWkzbHdNakE)
 
 ## Used library & tools
